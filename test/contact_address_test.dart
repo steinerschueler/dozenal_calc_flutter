@@ -43,7 +43,8 @@ void main() {
         .whereType<File>()
         .where((f) => f.path.endsWith('.md') || f.path.endsWith('.html'))
         .toList();
-    expect(files, hasLength(42));
+    // Three legal texts per language: privacy policy (md, html) and license.
+    expect(files, hasLength(3 * AppLocalizations.supportedLocales.length));
     for (final file in files) {
       final text = file.readAsStringSync();
       expect(text, contains(_mailtoWithPrefix), reason: file.path);
