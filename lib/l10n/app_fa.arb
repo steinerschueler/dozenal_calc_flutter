@@ -126,7 +126,7 @@
   "feedbackSend": "ارسال",
   "feedbackNoAnswer": "(بدون پاسخ)",
   "feedbackRatingValue": "{rating} از 5",
-  "feedbackMailSubject": "بازخورد Dozenal Calc",
+  "feedbackMailSubject": "بازخورد",
   "feedbackMailLikedLabel": "آنچه دوست داشتید:",
   "feedbackMailChangeLabel": "آنچه تغییر می‌دادید:",
   "feedbackMailVersionLabel": "نسخه",

@@ -4,7 +4,7 @@
 
 ## Pwy sydd y tu ôl i'r rhaglen hon?
 
-Datblygir a chyhoeddir Dozenal Calc gan **Eric Naville** (Bern, Y Swistir). Am gwestiynau am y polisi hwn neu'r rhaglen, mae croeso ichi gysylltu: dozenal@weltanschauung.app.
+Datblygir a chyhoeddir Dozenal Calc gan **Eric Naville** (Bern, Y Swistir). Am gwestiynau am y polisi hwn neu'r rhaglen, mae croeso ichi gysylltu: [contact@weltanschauung.app](mailto:contact@weltanschauung.app?subject=DOZENAL%20CALC%3A%20). Dechreuwch linell y pwnc gydag enw'r rhaglen mewn priflythrennau, er enghraifft “DOZENAL CALC: Mae'r fysell hafal yn cael ei thorri i ffwrdd ar y gwaelod”.
 
 ## Pa ddata a gesglir?
 
@@ -36,4 +36,4 @@ Os bydd fersiynau yn y dyfodol o'r rhaglen yn cyflwyno nodweddion sy'n gofyn am 
 
 ## Cyswllt
 
-Am gwestiynau am y polisi preifatrwydd hwn: dozenal@weltanschauung.app.
+Am gwestiynau am y polisi preifatrwydd hwn: [contact@weltanschauung.app](mailto:contact@weltanschauung.app?subject=DOZENAL%20CALC%3A%20).

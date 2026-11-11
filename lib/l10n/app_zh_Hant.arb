@@ -126,7 +126,7 @@
   "feedbackSend": "傳送",
   "feedbackNoAnswer": "（無回答）",
   "feedbackRatingValue": "{rating} / 5",
-  "feedbackMailSubject": "Dozenal Calc 意見回饋",
+  "feedbackMailSubject": "意見回饋",
   "feedbackMailLikedLabel": "喜歡的：",
   "feedbackMailChangeLabel": "想改變的：",
   "feedbackMailVersionLabel": "版本",

@@ -90,5 +90,5 @@ Dozenal Calc は通常の浮動小数点演算と並行して、正確な有理�
 異なる数体系が日常の分数計算をどう変えるかを示したい教員のために。自分の数学を見慣れない視点から見たい生徒のために。
 
 ライセンス：MIT ライセンス
-連絡先：dozenal@weltanschauung.app
+連絡先：contact@weltanschauung.app
 ```

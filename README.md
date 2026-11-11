@@ -136,4 +136,7 @@ Datenschutzerklärung) und liegt unter [`legal/privacy-policy.de.md`](legal/priv
 
 ## Kontakt
 
-<dozenal@weltanschauung.app>
+[contact@weltanschauung.app](mailto:contact@weltanschauung.app?subject=DOZENAL%20CALC%3A%20)
+
+Der Betreff beginnt mit dem Namen der App in Grossbuchstaben, etwa
+«DOZENAL CALC: Die Gleichtaste wird vom unteren Rand abgeschnitten».

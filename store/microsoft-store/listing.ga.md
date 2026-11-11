@@ -64,5 +64,5 @@ Cé dó é?
 Do mhúinteoirí ar mhaith leo a thaispeáint conas a d'athródh córas uimhreacha difriúil uimhríocht laethúil na gcodán. Do dhaltaí ar mhaith leo a gcuid matamaitice a fheiceáil ó pheirspictíocht neamhghnách.
 
 Ceadúnas: Ceadúnas MIT
-Teagmháil: dozenal@weltanschauung.app
+Teagmháil: contact@weltanschauung.app
 ```

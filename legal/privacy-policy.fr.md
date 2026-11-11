@@ -4,7 +4,7 @@
 
 ## Qui est derrière l'application ?
 
-Dozenal Calc est développée et publiée par **Eric Naville**, Berne, Suisse. Pour toute question sur cette politique ou sur l'application, vous pouvez me contacter à : dozenal@weltanschauung.app.
+Dozenal Calc est développée et publiée par **Eric Naville**, Berne, Suisse. Pour toute question sur cette politique ou sur l'application, vous pouvez me contacter à : [contact@weltanschauung.app](mailto:contact@weltanschauung.app?subject=DOZENAL%20CALC%3A%20). Merci de commencer l'objet par le nom de l'application en majuscules, par exemple « DOZENAL CALC: La touche égal est coupée par le bord inférieur ».
 
 ## Quelles données sont collectées ?
 
@@ -36,4 +36,4 @@ Si de futures versions de l'application introduisent des fonctionnalités néces
 
 ## Contact
 
-Pour toute question sur cette politique de confidentialité : dozenal@weltanschauung.app.
+Pour toute question sur cette politique de confidentialité : [contact@weltanschauung.app](mailto:contact@weltanschauung.app?subject=DOZENAL%20CALC%3A%20).

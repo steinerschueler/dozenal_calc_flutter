@@ -126,7 +126,7 @@
   "feedbackSend": "भेजें",
   "feedbackNoAnswer": "(कोई उत्तर नहीं)",
   "feedbackRatingValue": "{rating} में से 5",
-  "feedbackMailSubject": "Dozenal Calc प्रतिक्रिया",
+  "feedbackMailSubject": "प्रतिक्रिया",
   "feedbackMailLikedLabel": "जो पसंद आया:",
   "feedbackMailChangeLabel": "जो बदलेंगे:",
   "feedbackMailVersionLabel": "संस्करण",

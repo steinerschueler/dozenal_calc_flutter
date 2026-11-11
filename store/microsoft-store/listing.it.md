@@ -62,5 +62,5 @@ Per chi è?
 Per insegnanti che vogliono mostrare come un sistema numerico diverso cambierebbe il calcolo frazionario quotidiano. Per studenti che vogliono vedere la matematica da una prospettiva inconsueta.
 
 Licenza: licenza MIT
-Contatto: dozenal@weltanschauung.app
+Contatto: contact@weltanschauung.app
 ```

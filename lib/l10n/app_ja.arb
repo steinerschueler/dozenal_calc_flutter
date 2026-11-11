@@ -126,7 +126,7 @@
   "feedbackSend": "送信",
   "feedbackNoAnswer": "（回答なし）",
   "feedbackRatingValue": "{rating} / 5",
-  "feedbackMailSubject": "Dozenal Calc フィードバック",
+  "feedbackMailSubject": "フィードバック",
   "feedbackMailLikedLabel": "気に入った点：",
   "feedbackMailChangeLabel": "変えたい点：",
   "feedbackMailVersionLabel": "バージョン",

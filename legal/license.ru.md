@@ -26,7 +26,7 @@ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLI
 ## Автор
 
 **Эрик Навиль**, Берн, Швейцария
-Контакт: dozenal@weltanschauung.app
+Контакт: [contact@weltanschauung.app](mailto:contact@weltanschauung.app?subject=DOZENAL%20CALC%3A%20)
 
 ## Используемое стороннее программное обеспечение
 

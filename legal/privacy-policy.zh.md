@@ -4,7 +4,7 @@
 
 ## 谁在这个应用背后？
 
-Dozenal Calc 由 **Eric Naville**（瑞士伯尔尼）开发和发布。如对本政策或应用有疑问，可联系：dozenal@weltanschauung.app。
+Dozenal Calc 由 **Eric Naville**（瑞士伯尔尼）开发和发布。如对本政策或应用有疑问，可联系：[contact@weltanschauung.app](mailto:contact@weltanschauung.app?subject=DOZENAL%20CALC%3A%20)。请在邮件主题开头用大写字母写上应用名称，例如“DOZENAL CALC: 等号键被底部边缘截断”。
 
 ## 收集哪些数据？
 
@@ -36,4 +36,4 @@ Dozenal Calc 不请求任何 Android 权限 — 无访问相机、麦克风、�
 
 ## 联系
 
-如对本隐私政策有疑问：dozenal@weltanschauung.app。
+如对本隐私政策有疑问：[contact@weltanschauung.app](mailto:contact@weltanschauung.app?subject=DOZENAL%20CALC%3A%20)。

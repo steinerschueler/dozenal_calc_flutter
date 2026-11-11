@@ -74,7 +74,7 @@ Dozenal Calc 不做的事
 
 適合想要展示另一種數字系統如何改變日常分數運算的老師們——以及所有想從不尋常視角看待數學的人。
 
-授權：MIT。聯絡：dozenal@weltanschauung.app
+授權：MIT。聯絡：contact@weltanschauung.app
 ```
 
 ---

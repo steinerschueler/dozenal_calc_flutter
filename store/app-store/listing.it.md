@@ -74,7 +74,7 @@ Per chi?
 
 Per gli insegnanti che vogliono mostrare come un diverso sistema numerico cambi la quotidianità del calcolo con le frazioni — e per tutti coloro che vogliono vedere la matematica da una prospettiva inusuale.
 
-Licenza: MIT. Contatto: dozenal@weltanschauung.app
+Licenza: MIT. Contatto: contact@weltanschauung.app
 ```
 
 ---

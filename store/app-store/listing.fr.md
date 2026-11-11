@@ -74,7 +74,7 @@ Pour qui ?
 
 Pour les enseignantes et les enseignants qui veulent montrer comment un autre système de numération transforme le quotidien du calcul des fractions — et pour toutes celles et ceux qui veulent voir les mathématiques sous un angle inhabituel.
 
-Licence : MIT. Contact : dozenal@weltanschauung.app
+Licence : MIT. Contact : contact@weltanschauung.app
 ```
 
 ---

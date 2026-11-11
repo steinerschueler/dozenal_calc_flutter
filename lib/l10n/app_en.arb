@@ -138,7 +138,7 @@
   "feedbackSend": "Send",
   "feedbackNoAnswer": "(no answer)",
   "feedbackRatingValue": "{rating} out of 5",
-  "feedbackMailSubject": "Dozenal Calc Feedback",
+  "feedbackMailSubject": "Feedback",
   "feedbackMailLikedLabel": "What you liked:",
   "feedbackMailChangeLabel": "What you would change:",
   "feedbackMailVersionLabel": "Version",

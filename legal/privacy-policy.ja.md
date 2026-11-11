@@ -4,7 +4,7 @@
 
 ## このアプリの開発者は？
 
-Dozenal Calc は **Eric Naville**（スイス・ベルン）が開発・公開しています。本ポリシーまたはアプリに関するご質問は、dozenal@weltanschauung.app までお気軽にお問い合わせください。
+Dozenal Calc は **Eric Naville**（スイス・ベルン）が開発・公開しています。本ポリシーまたはアプリに関するご質問は、[contact@weltanschauung.app](mailto:contact@weltanschauung.app?subject=DOZENAL%20CALC%3A%20) までお気軽にお問い合わせください。件名の先頭には、アプリ名を大文字で入れてください（例：「DOZENAL CALC: イコールキーが画面の下端で切れている」）。
 
 ## どのようなデータが収集されますか？
 
@@ -36,4 +36,4 @@ Dozenal Calc は Android 権限を一切要求しません — カメラ、マ�
 
 ## 連絡先
 
-本プライバシーポリシーに関するご質問：dozenal@weltanschauung.app。
+本プライバシーポリシーに関するご質問：[contact@weltanschauung.app](mailto:contact@weltanschauung.app?subject=DOZENAL%20CALC%3A%20)。
