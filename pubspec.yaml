@@ -60,7 +60,7 @@ dev_dependencies:
   flutter_test:
     sdk: flutter
   msix: ^3.18.0
-  very_good_analysis: 11.0.0
+  very_good_analysis: 11.1.0
 
 flutter_launcher_icons:
   image_path: "assets/icon.png"
