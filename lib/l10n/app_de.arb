@@ -172,7 +172,7 @@
       }
     }
   },
-  "feedbackMailSubject": "Feedback Dozenal Calc",
+  "feedbackMailSubject": "Feedback",
   "feedbackMailLikedLabel": "Was hat dir gefallen:",
   "feedbackMailChangeLabel": "Was würdest du anders machen:",
   "feedbackMailVersionLabel": "Version",

@@ -74,7 +74,7 @@ Deutsch وEnglish وFrançais وEspañol وItaliano وفارسی وРусски�
 
 للمعلّمين والمعلّمات الراغبين في إظهار كيف يُغيّر نظام عددي مختلف ممارسات حساب الكسور اليومية — ولكل من يريد رؤية الرياضيات من منظور غير مألوف.
 
-الترخيص: MIT. للتواصل: dozenal@weltanschauung.app
+الترخيص: MIT. للتواصل: contact@weltanschauung.app
 ```
 
 ---

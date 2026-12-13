@@ -75,7 +75,7 @@ Dozenal Calc 不会做的事
 
 适合想要展示另一种数字系统如何改变日常分数运算的老师们——也适合所有想从一个不同寻常的视角看待数学的人。
 
-许可证:MIT。联系方式:dozenal@weltanschauung.app
+许可证:MIT。联系方式:contact@weltanschauung.app
 ```
 
 ---

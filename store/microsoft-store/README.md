@@ -63,7 +63,7 @@ bleibt „Dozenal Calc". Das per-Sprache lokalisierte Feld ist nur die
 - **Copyright/Trademark:** `© 2026 steinerschüler` (oder dein Name)
 - **Developed by:** `steinerschüler`
 - **Additional license terms / License:** MIT License
-- **Kontakt / Support:** `dozenal@weltanschauung.app`
+- **Kontakt / Support:** `contact@weltanschauung.app`
 - **Website:** `https://dozenal.weltanschauung.app`
 - **Privacy policy URL:** `https://dozenal.weltanschauung.app/privacy.html`
 - **Kategorie:** Education (sekundär: Productivity / Tools)

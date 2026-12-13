@@ -64,5 +64,5 @@ I bwy mae hwn?
 I athrawon sydd am ddangos sut y byddai system rifau wahanol yn newid rhifyddeg ffracsiynau bob dydd. I fyfyrwyr sydd am weld eu mathemateg o safbwynt anghyfarwydd.
 
 Trwydded: Trwydded MIT
-Cyswllt: dozenal@weltanschauung.app
+Cyswllt: contact@weltanschauung.app
 ```

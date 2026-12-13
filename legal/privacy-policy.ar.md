@@ -4,7 +4,7 @@
 
 ## من يقف وراء هذا التطبيق؟
 
-Dozenal Calc يطوّره وينشره **Eric Naville** (برن، سويسرا). للأسئلة حول هذه السياسة أو التطبيق، يمكنك التواصل: dozenal@weltanschauung.app.
+Dozenal Calc يطوّره وينشره **Eric Naville** (برن، سويسرا). للأسئلة حول هذه السياسة أو التطبيق، يمكنك التواصل: [contact@weltanschauung.app](mailto:contact@weltanschauung.app?subject=DOZENAL%20CALC%3A%20). يُرجى أن يبدأ عنوان الرسالة باسم التطبيق بأحرف كبيرة، مثل «DOZENAL CALC: زر يساوي مقطوع عند الحافة السفلية».
 
 ## ما البيانات التي تُجمع؟
 
@@ -36,4 +36,4 @@ Dozenal Calc لا يطلب أي إذن من أذونات Android — لا وصو
 
 ## الاتصال
 
-للأسئلة حول سياسة الخصوصية هذه: dozenal@weltanschauung.app.
+للأسئلة حول سياسة الخصوصية هذه: [contact@weltanschauung.app](mailto:contact@weltanschauung.app?subject=DOZENAL%20CALC%3A%20).

@@ -74,7 +74,7 @@ Who is it for?
 
 For teachers who want to show how a different number system transforms everyday work with fractions — and for anyone who wants to see mathematics from an unfamiliar perspective.
 
-License: MIT. Contact: dozenal@weltanschauung.app
+License: MIT. Contact: contact@weltanschauung.app
 ```
 
 ---

@@ -4,7 +4,7 @@
 
 ## ऐप के पीछे कौन है?
 
-Dozenal Calc को **एरिक नाविल**, बर्न, स्विट्ज़रलैंड, द्वारा विकसित और प्रकाशित किया गया है। इस नीति या ऐप के बारे में प्रश्नों के लिए, आप मुझसे संपर्क कर सकते हैं: dozenal@weltanschauung.app.
+Dozenal Calc को **एरिक नाविल**, बर्न, स्विट्ज़रलैंड, द्वारा विकसित और प्रकाशित किया गया है। इस नीति या ऐप के बारे में प्रश्नों के लिए, आप मुझसे संपर्क कर सकते हैं: [contact@weltanschauung.app](mailto:contact@weltanschauung.app?subject=DOZENAL%20CALC%3A%20). कृपया ईमेल के विषय की शुरुआत ऐप के नाम से बड़े अक्षरों में करें, जैसे “DOZENAL CALC: बराबर का बटन नीचे के किनारे से कट जाता है”।
 
 ## कौन सा डेटा एकत्र किया जाता है?
 
@@ -36,4 +36,4 @@ Dozenal Calc कोई Android अनुमति नहीं माँगत�
 
 ## संपर्क
 
-इस गोपनीयता नीति के बारे में प्रश्नों के लिए: dozenal@weltanschauung.app.
+इस गोपनीयता नीति के बारे में प्रश्नों के लिए: [contact@weltanschauung.app](mailto:contact@weltanschauung.app?subject=DOZENAL%20CALC%3A%20).

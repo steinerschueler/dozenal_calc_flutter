@@ -62,5 +62,5 @@ Für wen ist das?
 Für Lehrer und Lehrerinnen, die zeigen wollen, wie ein anderes Zahlensystem den Bruchrechen-Alltag verändern würde. Für Schüler und Schülerinnen, die ihre Mathematik aus einer ungewohnten Perspektive sehen wollen.
 
 Lizenz: MIT-Lizenz
-Kontakt: dozenal@weltanschauung.app
+Kontakt: contact@weltanschauung.app
 ```

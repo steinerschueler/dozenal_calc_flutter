@@ -94,5 +94,5 @@ The app works completely offline. What you type stays on your device.
 For teachers who want to show how a different number system would change everyday fraction arithmetic. For students who want to see their mathematics from an unfamiliar perspective.
 
 License: MIT License
-Contact: dozenal@weltanschauung.app
+Contact: contact@weltanschauung.app
 ```

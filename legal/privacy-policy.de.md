@@ -4,7 +4,7 @@
 
 ## Wer steht hinter der App?
 
-Dozenal Calc wird entwickelt und veröffentlicht von **Eric Naville**, Bern, Schweiz. Bei Fragen zu dieser Erklärung oder zur App kannst du mich erreichen unter: dozenal@weltanschauung.app.
+Dozenal Calc wird entwickelt und veröffentlicht von **Eric Naville**, Bern, Schweiz. Bei Fragen zu dieser Erklärung oder zur App kannst du mich erreichen unter: [contact@weltanschauung.app](mailto:contact@weltanschauung.app?subject=DOZENAL%20CALC%3A%20). Bitte beginne den Betreff mit dem Namen der App in Großbuchstaben, etwa «DOZENAL CALC: Die Gleichtaste wird vom unteren Rand abgeschnitten».
 
 ## Welche Daten werden gesammelt?
 
@@ -36,4 +36,4 @@ Sollten zukünftige Versionen der App Funktionen einführen, die eine Datenerheb
 
 ## Kontakt
 
-Bei Fragen zu dieser Datenschutzerklärung: dozenal@weltanschauung.app.
+Bei Fragen zu dieser Datenschutzerklärung: [contact@weltanschauung.app](mailto:contact@weltanschauung.app?subject=DOZENAL%20CALC%3A%20).

@@ -92,7 +92,7 @@ Die App funktioniert komplett offline. Was du tippst, bleibt auf deinem Gerät.
 Für Lehrer und Lehrerinnen, die zeigen wollen, wie ein anderes Zahlensystem den Bruchrechen-Alltag verändern würde. Für Schüler und Schülerinnen, die ihre Mathematik aus einer ungewohnten Perspektive sehen wollen.
 
 Lizenz: MIT-Lizenz
-Kontakt: dozenal@weltanschauung.app
+Kontakt: contact@weltanschauung.app
 ```
 
 ---
@@ -105,7 +105,7 @@ Kontakt: dozenal@weltanschauung.app
 | Hauptkategorie | Bildung (Education) |
 | Sekundärkategorie | Tools |
 | Tags | calculator, mathematics, dozenal, base-12, education |
-| Kontakt-E-Mail | `dozenal@weltanschauung.app` |
+| Kontakt-E-Mail | `contact@weltanschauung.app` |
 | Website (optional) | `https://dozenal.weltanschauung.app` |
 | Privacy-Policy-URL | `https://dozenal.weltanschauung.app/privacy.html` |
 | Land/Region | Schweiz (oder weltweit) |

@@ -126,7 +126,7 @@
   "feedbackSend": "Отправить",
   "feedbackNoAnswer": "(нет ответа)",
   "feedbackRatingValue": "{rating} из 5",
-  "feedbackMailSubject": "Отзыв Dozenal Calc",
+  "feedbackMailSubject": "Отзыв",
   "feedbackMailLikedLabel": "Что понравилось:",
   "feedbackMailChangeLabel": "Что бы изменили:",
   "feedbackMailVersionLabel": "Версия",

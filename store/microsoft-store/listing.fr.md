@@ -62,5 +62,5 @@ L'application fonctionne entièrement hors ligne. Ce que vous tapez reste sur vo
 Aux enseignant·es qui souhaitent montrer comment un autre système numérique changerait le quotidien du calcul fractionnaire. Aux élèves qui souhaitent voir leurs mathématiques sous un angle inhabituel.
 
 Licence : licence MIT
-Contact : dozenal@weltanschauung.app
+Contact : contact@weltanschauung.app
 ```

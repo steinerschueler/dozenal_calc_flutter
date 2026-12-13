@@ -4,7 +4,7 @@
 
 ## Cé atá taobh thiar den aip?
 
-Forbraíonn agus foilsíonn **Eric Naville**, Beirn, an Eilvéis, Dozenal Calc. Le haghaidh ceisteanna faoin bpolasaí seo nó faoin aip, is féidir leat teagmháil a dhéanamh liom ag: dozenal@weltanschauung.app.
+Forbraíonn agus foilsíonn **Eric Naville**, Beirn, an Eilvéis, Dozenal Calc. Le haghaidh ceisteanna faoin bpolasaí seo nó faoin aip, is féidir leat teagmháil a dhéanamh liom ag: [contact@weltanschauung.app](mailto:contact@weltanschauung.app?subject=DOZENAL%20CALC%3A%20). Tosaigh líne an ábhair le hainm na haipe i gceannlitreacha, mar shampla “DOZENAL CALC: Tá an cnaipe = gearrtha ag bun an scáileáin”.
 
 ## Cén sonraí a bhailítear?
 
@@ -36,4 +36,4 @@ Má thugann leaganacha amach anseo den aip gnéithe a éilíonn bailiú sonraí 
 
 ## Teagmháil
 
-Le haghaidh ceisteanna faoin bpolasaí príobháideachta seo: dozenal@weltanschauung.app.
+Le haghaidh ceisteanna faoin bpolasaí príobháideachta seo: [contact@weltanschauung.app](mailto:contact@weltanschauung.app?subject=DOZENAL%20CALC%3A%20).

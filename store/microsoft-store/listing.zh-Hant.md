@@ -62,5 +62,5 @@ Dozenal Calc 不做什麼
 為想展示一種不同的數系如何改變日常分數運算的教師而設。為想以陌生的視角看自己數學的學生而設。
 
 授權：MIT 授權
-聯絡：dozenal@weltanschauung.app
+聯絡：contact@weltanschauung.app
 ```

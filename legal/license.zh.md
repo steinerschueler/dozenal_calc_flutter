@@ -26,7 +26,7 @@ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLI
 ## 作者
 
 **Eric Naville**，瑞士伯尔尼
-联系：dozenal@weltanschauung.app
+联系：[contact@weltanschauung.app](mailto:contact@weltanschauung.app?subject=DOZENAL%20CALC%3A%20)
 
 ## 使用的第三方软件
 

@@ -126,7 +126,7 @@
   "feedbackSend": "Enviar",
   "feedbackNoAnswer": "(sin respuesta)",
   "feedbackRatingValue": "{rating} de 5",
-  "feedbackMailSubject": "Comentarios Dozenal Calc",
+  "feedbackMailSubject": "Comentarios",
   "feedbackMailLikedLabel": "Lo que te gustó:",
   "feedbackMailChangeLabel": "Lo que cambiarías:",
   "feedbackMailVersionLabel": "Versión",

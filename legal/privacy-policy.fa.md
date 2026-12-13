@@ -4,7 +4,7 @@
 
 ## چه کسی پشت برنامه است؟
 
-Dozenal Calc توسط **اریک ناویل**، برن، سوئیس، توسعه داده شده و منتشر می‌شود. برای سوالات درباره این سیاست یا برنامه می‌توانید با من تماس بگیرید: dozenal@weltanschauung.app.
+Dozenal Calc توسط **اریک ناویل**، برن، سوئیس، توسعه داده شده و منتشر می‌شود. برای سوالات درباره این سیاست یا برنامه می‌توانید با من تماس بگیرید: [contact@weltanschauung.app](mailto:contact@weltanschauung.app?subject=DOZENAL%20CALC%3A%20). لطفاً موضوع ایمیل را با نام برنامه با حروف بزرگ شروع کنید، مثلاً «DOZENAL CALC: دکمهٔ مساوی در لبهٔ پایین بریده می‌شود».
 
 ## چه داده‌هایی جمع‌آوری می‌شود؟
 
@@ -36,4 +36,4 @@ Dozenal Calc هیچ مجوز Android درخواست نمی‌کند — هیچ �
 
 ## تماس
 
-برای سوالات درباره این سیاست حفظ حریم خصوصی: dozenal@weltanschauung.app.
+برای سوالات درباره این سیاست حفظ حریم خصوصی: [contact@weltanschauung.app](mailto:contact@weltanschauung.app?subject=DOZENAL%20CALC%3A%20).

@@ -10,7 +10,24 @@ import 'package:dozenal_calc_flutter/license_page.dart' show openExternalLink;
 import 'package:flutter/material.dart';
 import 'package:package_info_plus/package_info_plus.dart';
 
-const String _feedbackEmail = 'dozenal@weltanschauung.app';
+/// Shared contact address of all apps by the same developer.
+const String feedbackEmail = 'contact@weltanschauung.app';
+
+/// Untranslated subject prefix that sorts incoming mail by app. It stays the
+/// same in every language.
+const String feedbackSubjectPrefix = 'DOZENAL CALC: ';
+
+/// Builds the mailto: URI that the feedback dialog hands to the mail client.
+/// [subject] is the translated rest of the subject, after the prefix.
+Uri buildFeedbackMailUri({required String subject, required String body}) {
+  return Uri(
+    scheme: 'mailto',
+    path: feedbackEmail,
+    query:
+        'subject=${Uri.encodeComponent('$feedbackSubjectPrefix$subject')}'
+        '&body=${Uri.encodeComponent(body)}',
+  );
+}
 
 Future<void> showFeedbackDialog(BuildContext context) async {
   await showDialog<void>(
@@ -68,12 +85,9 @@ $change
 ${l.feedbackMailVersionLabel}: ${pkg.version}
 ${l.feedbackMailBuildLabel}: ${pkg.buildNumber}
 ''';
-    final uri = Uri(
-      scheme: 'mailto',
-      path: _feedbackEmail,
-      query:
-          'subject=${Uri.encodeComponent(l.feedbackMailSubject)}'
-          '&body=${Uri.encodeComponent(body)}',
+    final uri = buildFeedbackMailUri(
+      subject: l.feedbackMailSubject,
+      body: body,
     );
     if (!mounted) return;
     // Open the link BEFORE popping: openExternalLink needs a live context for

@@ -62,5 +62,5 @@ Dozenal Calc 不做什么
 为想要展示一种不同的数系如何改变日常分数运算的教师准备。为想要从一个陌生的视角看自己数学的学生准备。
 
 许可证：MIT 许可证
-联系：dozenal@weltanschauung.app
+联系：contact@weltanschauung.app
 ```

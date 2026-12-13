@@ -74,7 +74,7 @@ Für wen?
 
 Für Lehrerinnen und Lehrer, die zeigen wollen, wie ein anderes Zahlensystem den Bruchrechen-Alltag verändert — und für alle, die Mathematik aus einer ungewohnten Perspektive sehen wollen.
 
-Lizenz: MIT. Kontakt: dozenal@weltanschauung.app
+Lizenz: MIT. Kontakt: contact@weltanschauung.app
 ```
 
 ---

@@ -15,6 +15,8 @@ Git-Historie zusammengefasst. Nur `v1.5.1` ist als Git-Tag vorhanden.
 
 ### Changed
 
+- Neue Kontaktadresse `contact@weltanschauung.app` im Feedback-Dialog, in Datenschutzerklärung, Lizenz und Store-Texten.
+  Der Betreff beginnt mit «DOZENAL CALC», die alte Adresse leitet weiter.
 - Die Preiskurve nennt echte Mengen («1 g Gold = 290 L Getreide»), springt per Epochen-Chip zu Zeiträumen, endet bei den
   Daten und zeigt Unsicherheit als Balken.
 - Das Menü ist in Gruppen geordnet und auf Flächen wie die Tasten gesetzt, die drei Anleitungen liegen unter «Bedienung».

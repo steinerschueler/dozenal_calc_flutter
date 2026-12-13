@@ -90,5 +90,5 @@ La aplicación funciona completamente sin conexión. Lo que escribes permanece e
 Para docentes que quieran mostrar cómo un sistema numérico diferente cambiaría el cálculo cotidiano de fracciones. Para alumnos que quieran ver sus matemáticas desde una perspectiva inhabitual.
 
 Licencia: licencia MIT
-Contacto: dozenal@weltanschauung.app
+Contacto: contact@weltanschauung.app
 ```

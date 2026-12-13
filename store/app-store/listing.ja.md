@@ -74,7 +74,7 @@ Dozenal Calc がしないこと
 
 別の数体系が、分数計算の日常をどう変えるかを示したい先生方のために——そして、数学を見慣れない視点から眺めてみたいすべての人のために。
 
-ライセンス：MIT。お問い合わせ：dozenal@weltanschauung.app
+ライセンス：MIT。お問い合わせ：contact@weltanschauung.app
 ```
 
 ---
