@@ -7,6 +7,6 @@ fachbegriff_bedeutung: Erster Rechner, rechnet in Basis 12 oder 10
 groesse: gross
 klasse: oeffentlich
 personendaten: keine
-projektname: ens_dozenal_calc
+projektname: naa_dozenal_calc
 sprache: dart
 zweck: Wissenschaftsrechner, der in Basis 12 rechnet
